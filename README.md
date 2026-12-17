@@ -1,7 +1,7 @@
 # Hardware-Rooted Trust for On-Device Robot Foundation Models: measurements
 
 Companion repository for the paper *SoK: Hardware-Rooted Trust for On-Device Robot Foundation Models, from
-Secure Boot to Attested Action* (N. Singh). It contains the scripts, raw measurements and analysis behind the
+Secure Boot to Attested Action* (N. Singh, R. Kumar, S. Singh). It contains the scripts, raw measurements and analysis behind the
 paper's measured instantiation (Section VIII).
 
 The measurements use the real public releases of two vision-language-action models, **OpenVLA-7B** (15.1 GB,
