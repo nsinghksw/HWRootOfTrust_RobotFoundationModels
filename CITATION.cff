@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these measurements or scripts, please cite them as below."
+title: "Hardware-Rooted Trust for On-Device Robot Foundation Models: measurement scripts and data"
+type: software
+license: MIT
+repository-code: "https://github.com/nsinghksw/HWRootOfTrust_RobotFoundationModels"
+version: "1.0.0"
+date-released: "2026-12-16"
+authors:
+  - family-names: Singh
+    given-names: Nishant
+    affiliation: "Central Washington University"
+    email: nsinghksw@gmail.com
+keywords:
+  - robot foundation models
+  - vision-language-action models
+  - secure boot
+  - remote attestation
+  - model signing
+preferred-citation:
+  type: article
+  title: "SoK: Hardware-Rooted Trust for On-Device Robot Foundation Models, from Secure Boot to Attested Action"
+  authors:
+    - family-names: Singh
+      given-names: Nishant
+  year: 2026

@@ -1,0 +1,1009 @@
+{
+ "environment": [
+  {
+   "host": "vm",
+   "kernel": "6.18.44-fc-v2771",
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "ncpu": 2,
+   "sha_ni": true,
+   "avx2": true,
+   "python": "3.13.18",
+   "mem_gb": 7.8,
+   "utc": "2026-12-17T01:07:43Z"
+  }
+ ],
+ "inventory": {
+  "openvla-7b": {
+   "documentation": {
+    "files": 1,
+    "bytes": 5038
+   },
+   "tokenizer": {
+    "files": 5,
+    "bytes": 2344464
+   },
+   "configuration": {
+    "files": 5,
+    "bytes": 157392
+   },
+   "code": {
+    "files": 3,
+    "bytes": 44645
+   },
+   "weights": {
+    "files": 3,
+    "bytes": 15082600824
+   }
+  },
+  "smolvla_base": {
+   "documentation": {
+    "files": 1,
+    "bytes": 4680
+   },
+   "configuration": {
+    "files": 3,
+    "bytes": 4831
+   },
+   "weights": {
+    "files": 3,
+    "bytes": 906713800
+   }
+  },
+  "qwen2.5-0.5b-q4km": {
+   "weights": {
+    "files": 1,
+    "bytes": 491400032
+   }
+  },
+  "qwen2.5-1.5b-q4km": {
+   "weights": {
+    "files": 1,
+    "bytes": 1117320736
+   }
+  },
+  "qwen2.5-3b-q4km": {
+   "weights": {
+    "files": 1,
+    "bytes": 2104932768
+   }
+  }
+ },
+ "inventory_publisher_match": {
+  "openvla-7b": [
+   4,
+   4
+  ],
+  "smolvla_base": [
+   3,
+   3
+  ],
+  "qwen2.5-0.5b-q4km": [
+   0,
+   0
+  ],
+  "qwen2.5-1.5b-q4km": [
+   0,
+   0
+  ],
+  "qwen2.5-3b-q4km": [
+   0,
+   0
+  ]
+ },
+ "inventory_files": [
+  {
+   "set": "openvla-7b",
+   "file": "README.md",
+   "bytes": 5038,
+   "class": "documentation",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "added_tokens.json",
+   "bytes": 21,
+   "class": "tokenizer",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "config.json",
+   "bytes": 60712,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": true,
+   "auto_map": {
+    "AutoConfig": "configuration_prismatic.OpenVLAConfig",
+    "AutoModelForVision2Seq": "modeling_prismatic.OpenVLAForActionPrediction"
+   }
+  },
+  {
+   "set": "openvla-7b",
+   "file": "configuration_prismatic.py",
+   "bytes": 5865,
+   "class": "code",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "generation_config.json",
+   "bytes": 136,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "model-00001-of-00003.safetensors",
+   "bytes": 6948961960,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "model-00002-of-00003.safetensors",
+   "bytes": 6971232040,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "model-00003-of-00003.safetensors",
+   "bytes": 1162406824,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "model.safetensors.index.json",
+   "bytes": 94764,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "modeling_prismatic.py",
+   "bytes": 26062,
+   "class": "code",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "preprocessor_config.json",
+   "bytes": 1650,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "processing_prismatic.py",
+   "bytes": 12718,
+   "class": "code",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "processor_config.json",
+   "bytes": 130,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "special_tokens_map.json",
+   "bytes": 552,
+   "class": "tokenizer",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "tokenizer.json",
+   "bytes": 1842976,
+   "class": "tokenizer",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "tokenizer.model",
+   "bytes": 499723,
+   "class": "tokenizer",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "openvla-7b",
+   "file": "tokenizer_config.json",
+   "bytes": 1192,
+   "class": "tokenizer",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "README.md",
+   "bytes": 4680,
+   "class": "documentation",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "config.json",
+   "bytes": 2299,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": false,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "model.safetensors",
+   "bytes": 906712520,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "policy_postprocessor.json",
+   "bytes": 660,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+   "bytes": 640,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "policy_preprocessor.json",
+   "bytes": 1872,
+   "class": "configuration",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "smolvla_base",
+   "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+   "bytes": 640,
+   "class": "weights",
+   "matches_publisher": true,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "qwen2.5-0.5b-q4km",
+   "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "bytes": 491400032,
+   "class": "weights",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "bytes": 1117320736,
+   "class": "weights",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+   "bytes": 2104932768,
+   "class": "weights",
+   "matches_publisher": null,
+   "has_norm_stats": null,
+   "auto_map": null
+  }
+ ],
+ "eager": {
+  "openvla-7b": {
+   "cold": {
+    "median_s": 24.92134588199997,
+    "n": 3,
+    "mib_per_s": 577.2690783148679
+   },
+   "warm": {
+    "median_s": 24.198453001000075,
+    "n": 3,
+    "mib_per_s": 594.5141355554255
+   },
+   "cold_read_only": {
+    "median_s": 9.948863805999963,
+    "n": 3,
+    "mib_per_s": 1446.0266667829994
+   },
+   "bytes": 15085152363
+  },
+  "smolvla_base": {
+   "cold": {
+    "median_s": 1.0620682750000014,
+    "n": 3,
+    "mib_per_s": 814.1837527229927
+   },
+   "warm": {
+    "median_s": 0.8826077329999862,
+    "n": 3,
+    "mib_per_s": 979.7316536626698
+   },
+   "cold_read_only": {
+    "median_s": 0.2930187750000641,
+    "n": 3,
+    "mib_per_s": 2951.069376995885
+   },
+   "bytes": 906723311
+  },
+  "qwen2.5-0.5b-q4km": {
+   "cold": {
+    "median_s": 0.6131634989999384,
+    "n": 3,
+    "mib_per_s": 764.291400848139
+   },
+   "warm": {
+    "median_s": 0.4951813500001663,
+    "n": 3,
+    "mib_per_s": 946.3918412909776
+   },
+   "cold_read_only": {
+    "median_s": 0.1590362259998983,
+    "n": 3,
+    "mib_per_s": 2946.722274457827
+   },
+   "bytes": 491400032
+  },
+  "qwen2.5-1.5b-q4km": {
+   "cold": {
+    "median_s": 1.3144863850000092,
+    "n": 3,
+    "mib_per_s": 810.6284715237432
+   },
+   "warm": {
+    "median_s": 1.0365606039999875,
+    "n": 3,
+    "mib_per_s": 1027.9766421755123
+   },
+   "cold_read_only": {
+    "median_s": 0.3421585050000431,
+    "n": 3,
+    "mib_per_s": 3114.2294391051128
+   },
+   "bytes": 1117320736
+  },
+  "qwen2.5-3b-q4km": {
+   "cold": {
+    "median_s": 2.5665301539997927,
+    "n": 3,
+    "mib_per_s": 782.1534126435507
+   },
+   "warm": {
+    "median_s": 1.9938787850001063,
+    "n": 3,
+    "mib_per_s": 1006.7915530799976
+   },
+   "cold_read_only": {
+    "median_s": 0.7798728120001215,
+    "n": 3,
+    "mib_per_s": 2574.0355192728566
+   },
+   "bytes": 2104932768
+  }
+ },
+ "merkle": [
+  {
+   "tool": "fsverity digest",
+   "set": "openvla-7b",
+   "file": "model-00001-of-00003.safetensors",
+   "bytes": 6948961960,
+   "median_s": 9.291333945000133,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 54722560,
+   "overhead_pct": 0.7874925825612089
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "openvla-7b",
+   "file": "model-00002-of-00003.safetensors",
+   "bytes": 6971232040,
+   "median_s": 9.08671527599995,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 54894592,
+   "overhead_pct": 0.7874446250680246
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "openvla-7b",
+   "file": "model-00003-of-00003.safetensors",
+   "bytes": 1162406824,
+   "median_s": 1.3032540469998821,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 9162752,
+   "overhead_pct": 0.7882569003225328
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "qwen2.5-0.5b-q4km",
+   "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "bytes": 491400032,
+   "median_s": 0.6271100980000028,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 3878912,
+   "overhead_pct": 0.7893593299562504
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "qwen2.5-1.5b-q4km",
+   "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "bytes": 1117320736,
+   "median_s": 1.3484066420001,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 8806400,
+   "overhead_pct": 0.7881711773762338
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "qwen2.5-3b-q4km",
+   "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+   "bytes": 2104932768,
+   "median_s": 3.3942706329999055,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 16580608,
+   "overhead_pct": 0.7877024982491032
+  },
+  {
+   "tool": "fsverity digest",
+   "set": "smolvla_base",
+   "file": "model.safetensors",
+   "bytes": 906712520,
+   "median_s": 1.1083016620000308,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "tree_bytes": 7147520,
+   "overhead_pct": 0.7882895451802078
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "openvla-7b",
+   "file": "model-00001-of-00003.safetensors",
+   "bytes": 6948961960,
+   "median_s": 8.153838088000157,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 54726656,
+   "verify_median_s": 8.167209641999989,
+   "overhead_pct": 0.7875515266167898
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "openvla-7b",
+   "file": "model-00002-of-00003.safetensors",
+   "bytes": 6971232040,
+   "median_s": 8.059391544999926,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 54898688,
+   "verify_median_s": 8.273827092999909,
+   "overhead_pct": 0.7875033808227677
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "openvla-7b",
+   "file": "model-00003-of-00003.safetensors",
+   "bytes": 1162406824,
+   "median_s": 1.3123640020000948,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 9166848,
+   "verify_median_s": 1.407027024999934,
+   "overhead_pct": 0.7886092726516891
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "qwen2.5-0.5b-q4km",
+   "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "bytes": 491400032,
+   "median_s": 0.5531194620000406,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 3883008,
+   "verify_median_s": 0.5777731799998946,
+   "overhead_pct": 0.7901928667355073
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "qwen2.5-1.5b-q4km",
+   "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "bytes": 1117320736,
+   "median_s": 1.2466706699999577,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 8810496,
+   "verify_median_s": 1.3420610170001055,
+   "overhead_pct": 0.788537768621525
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "qwen2.5-3b-q4km",
+   "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+   "bytes": 2104932768,
+   "median_s": 2.5428098250001767,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 16584704,
+   "verify_median_s": 2.608984388999943,
+   "overhead_pct": 0.7878970887872082
+  },
+  {
+   "tool": "veritysetup format",
+   "set": "smolvla_base",
+   "file": "model.safetensors",
+   "bytes": 906712520,
+   "median_s": 0.9729486710000401,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "hash_file_bytes": 7151616,
+   "verify_median_s": 1.1117861220000123,
+   "overhead_pct": 0.7887412870399099
+  }
+ ],
+ "blocks": [
+  {
+   "set": "openvla-7b",
+   "mode": "rand",
+   "verify": 0,
+   "blocks": 65536,
+   "median_us_per_block": 37.98,
+   "median_mib_per_s": 102.85,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "openvla-7b",
+   "mode": "rand",
+   "verify": 1,
+   "blocks": 65536,
+   "median_us_per_block": 38.584,
+   "median_mib_per_s": 101.24,
+   "mismatch": 0,
+   "leaf_build_s": 1.4901
+  },
+  {
+   "set": "openvla-7b",
+   "mode": "seq",
+   "verify": 0,
+   "blocks": 283791,
+   "median_us_per_block": 1.834,
+   "median_mib_per_s": 2129.73,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "openvla-7b",
+   "mode": "seq",
+   "verify": 1,
+   "blocks": 283791,
+   "median_us_per_block": 4.762,
+   "median_mib_per_s": 820.35,
+   "mismatch": 0,
+   "leaf_build_s": 1.4991
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "rand",
+   "verify": 0,
+   "blocks": 65536,
+   "median_us_per_block": 36.807,
+   "median_mib_per_s": 106.13,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "rand",
+   "verify": 1,
+   "blocks": 65536,
+   "median_us_per_block": 41.331,
+   "median_mib_per_s": 94.51,
+   "mismatch": 0,
+   "leaf_build_s": 1.3423
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "seq",
+   "verify": 0,
+   "blocks": 272784,
+   "median_us_per_block": 1.827,
+   "median_mib_per_s": 2137.79,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "seq",
+   "verify": 1,
+   "blocks": 272784,
+   "median_us_per_block": 4.957,
+   "median_mib_per_s": 788.07,
+   "mismatch": 0,
+   "leaf_build_s": 1.2298
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "rand",
+   "verify": 0,
+   "blocks": 65536,
+   "median_us_per_block": 39.436,
+   "median_mib_per_s": 99.05,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "rand",
+   "verify": 1,
+   "blocks": 65536,
+   "median_us_per_block": 42.675,
+   "median_mib_per_s": 91.54,
+   "mismatch": 0,
+   "leaf_build_s": 2.8228
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "seq",
+   "verify": 0,
+   "blocks": 513900,
+   "median_us_per_block": 2.115,
+   "median_mib_per_s": 1846.6,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "seq",
+   "verify": 1,
+   "blocks": 513900,
+   "median_us_per_block": 4.288,
+   "median_mib_per_s": 911.06,
+   "mismatch": 0,
+   "leaf_build_s": 2.4762
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "rand",
+   "verify": 0,
+   "blocks": 65536,
+   "median_us_per_block": 35.054,
+   "median_mib_per_s": 111.44,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "rand",
+   "verify": 1,
+   "blocks": 65536,
+   "median_us_per_block": 38.888,
+   "median_mib_per_s": 100.45,
+   "mismatch": 0,
+   "leaf_build_s": 1.0992
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "seq",
+   "verify": 0,
+   "blocks": 221366,
+   "median_us_per_block": 1.934,
+   "median_mib_per_s": 2020.3,
+   "mismatch": 0,
+   "leaf_build_s": null
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "seq",
+   "verify": 1,
+   "blocks": 221366,
+   "median_us_per_block": 4.203,
+   "median_mib_per_s": 929.38,
+   "mismatch": 0,
+   "leaf_build_s": 1.1328
+  }
+ ],
+ "block_overhead": [
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "seq",
+   "added_us_per_block": 2.173,
+   "slowdown_pct": 102.74231678486996
+  },
+  {
+   "set": "qwen2.5-3b-q4km",
+   "mode": "rand",
+   "added_us_per_block": 3.238999999999997,
+   "slowdown_pct": 8.213307637691436
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "seq",
+   "added_us_per_block": 3.13,
+   "slowdown_pct": 171.31910235358512
+  },
+  {
+   "set": "qwen2.5-1.5b-q4km",
+   "mode": "rand",
+   "added_us_per_block": 4.524000000000001,
+   "slowdown_pct": 12.291140272230837
+  },
+  {
+   "set": "openvla-7b",
+   "mode": "seq",
+   "added_us_per_block": 2.9279999999999995,
+   "slowdown_pct": 159.65103598691383
+  },
+  {
+   "set": "openvla-7b",
+   "mode": "rand",
+   "added_us_per_block": 0.6040000000000063,
+   "slowdown_pct": 1.5903106898367714
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "seq",
+   "added_us_per_block": 2.269,
+   "slowdown_pct": 117.3216132368149
+  },
+  {
+   "set": "smolvla_base",
+   "mode": "rand",
+   "added_us_per_block": 3.833999999999996,
+   "slowdown_pct": 10.937410851828599
+  }
+ ],
+ "signing": [
+  {
+   "set": "openvla-7b",
+   "workers": 1,
+   "bytes": 15085152363,
+   "sign_median_s": 14.82967587600001,
+   "verify_median_s": 15.273041104999947,
+   "verified": true,
+   "sig_bytes": 5099
+  },
+  {
+   "set": "openvla-7b",
+   "workers": 2,
+   "bytes": 15085152363,
+   "sign_median_s": 10.736909105999985,
+   "verify_median_s": 11.630392092999955,
+   "verified": true,
+   "sig_bytes": 5099
+  },
+  {
+   "set": "smolvla_base",
+   "workers": 1,
+   "bytes": 906723311,
+   "sign_median_s": 0.8012249299999894,
+   "verify_median_s": 0.7801315980000254,
+   "verified": true,
+   "sig_bytes": 2843
+  },
+  {
+   "set": "smolvla_base",
+   "workers": 2,
+   "bytes": 906723311,
+   "sign_median_s": 0.7952813130000322,
+   "verify_median_s": 0.7746218079998926,
+   "verified": true,
+   "sig_bytes": 2843
+  }
+ ],
+ "tamper": [
+  {
+   "set": "smolvla_base",
+   "case": "flip one bit in a weight shard",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: ['Hash mismatch for \\'policy_postprocessor_step_0_unnormalizer_processor.safetensors\\': "
+  },
+  {
+   "set": "smolvla_base",
+   "case": "change action normalization in config.json",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Hash mismatch for 'config.json': Expected 'Digest(algorithm='sha256', digest_value=b'e"
+  },
+  {
+   "set": "smolvla_base",
+   "case": "add an unsigned adapter file",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Extra files found in model 'm': adapter.safetensors\"]"
+  },
+  {
+   "set": "smolvla_base",
+   "case": "remove a file",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Missing files in model 'm': policy_postprocessor_step_0_unnormalizer_processor.safeten"
+  },
+  {
+   "set": "smolvla_base",
+   "case": "modified weights re-signed with the publisher key",
+   "verified": true,
+   "error": ""
+  },
+  {
+   "set": "smolvla_base",
+   "case": "rollback: older genuine release with its original signature",
+   "verified": true,
+   "error": ""
+  },
+  {
+   "set": "openvla-7b",
+   "case": "flip one bit in a weight shard",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: ['Hash mismatch for \\'model-00003-of-00003.safetensors\\': Expected \\'Digest(algorithm=\\'"
+  },
+  {
+   "set": "openvla-7b",
+   "case": "change action normalization in config.json",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: ['Hash mismatch for \\'config.json\\': Expected \\'Digest(algorithm=\\'sha256\\', digest_valu"
+  },
+  {
+   "set": "openvla-7b",
+   "case": "modify a Python source file",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Hash mismatch for 'configuration_prismatic.py': Expected 'Digest(algorithm='sha256', d"
+  },
+  {
+   "set": "openvla-7b",
+   "case": "add an unsigned adapter file",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Extra files found in model 'm': adapter.safetensors\"]"
+  },
+  {
+   "set": "openvla-7b",
+   "case": "remove a file",
+   "verified": false,
+   "error": "ValueError: Signature mismatch: [\"Missing files in model 'm': model-00003-of-00003.safetensors\"]"
+  },
+  {
+   "set": "openvla-7b",
+   "case": "modified weights re-signed with the publisher key",
+   "verified": true,
+   "error": ""
+  },
+  {
+   "set": "openvla-7b",
+   "case": "rollback: older genuine release with its original signature",
+   "verified": true,
+   "error": ""
+  }
+ ],
+ "inmemory_detection": [
+  {
+   "set": "smolvla_base",
+   "file": "model.safetensors",
+   "bytes": 906712520,
+   "file_digest_before": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+   "file_digest_after": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+   "file_check_detects": false,
+   "memory_digest_detects": true
+  }
+ ],
+ "inmemory_rehash_gib_per_s": {
+  "sha256": 1.0436422141191102,
+  "blake2b": 0.6437350678149808,
+  "sha512": 0.651700689147181
+ },
+ "inmemory_scan_openvla": {
+  "scan_s_one_core": 13.461646862410753,
+  "cpu_share_for_period_s": {
+   "10": 1.0,
+   "60": 0.2243607810401792,
+   "300": 0.04487215620803584,
+   "3600": 0.0037393463506696536
+  }
+ },
+ "attest": {
+  "n_ok": 30,
+  "n": 30,
+  "extend_median_ms": 5.2375769998889155,
+  "quote_median_ms": 12.976918000049409,
+  "checkquote_median_ms": 6.342568000036408,
+  "quote_p95_ms": 14.668942200080435,
+  "evidence_bytes": 869,
+  "appraisal_tampered": {
+   "step": "appraisal_tampered",
+   "reference_pcr23": "d6b3f9685eab7e2bc957acb4983c4600b8ac70429d81a9e99ecc0739158e9880",
+   "quoted_pcr23": "828100cff42ab87f86589d22ac2f921b9e6dcda633dc913dca53f72f376d3bb2",
+   "appraisal_accepts": false
+  },
+  "createak_s": 0.020189267999967342
+ }
+}

@@ -1,0 +1,5 @@
+model-signing==1.1.1
+pyOpenSSL>=24.0
+numpy>=1.26
+matplotlib>=3.8
+requests>=2.31

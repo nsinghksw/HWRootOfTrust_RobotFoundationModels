@@ -1,0 +1,10 @@
+{"set": "smolvla_base", "file": "model.safetensors", "bytes": 906712520, "file_digest_before": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb", "file_digest_after": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb", "file_check_detects": false, "memory_digest_detects": true}
+{"algo": "sha256", "rep": 0, "bytes": 906712520, "seconds": 0.811979306000012, "gib_per_s": 1.0399795072640388}
+{"algo": "sha256", "rep": 1, "bytes": 906712520, "seconds": 0.783056710999972, "gib_per_s": 1.07839167546898}
+{"algo": "sha256", "rep": 2, "bytes": 906712520, "seconds": 0.8091296299999158, "gib_per_s": 1.0436422141191102}
+{"algo": "blake2b", "rep": 0, "bytes": 906712520, "seconds": 1.3117847399998936, "gib_per_s": 0.6437350678149808}
+{"algo": "blake2b", "rep": 1, "bytes": 906712520, "seconds": 1.314612119000003, "gib_per_s": 0.6423505658877062}
+{"algo": "blake2b", "rep": 2, "bytes": 906712520, "seconds": 1.304504181000084, "gib_per_s": 0.6473278130201978}
+{"algo": "sha512", "rep": 0, "bytes": 906712520, "seconds": 1.3291771879999033, "gib_per_s": 0.635311714785877}
+{"algo": "sha512", "rep": 1, "bytes": 906712520, "seconds": 1.29575102900003, "gib_per_s": 0.651700689147181}
+{"algo": "sha512", "rep": 2, "bytes": 906712520, "seconds": 1.2857541189998756, "gib_per_s": 0.6567677490462469}
